@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- SPDX-License-Identifier: GPL-3.0-only. Generic source build icon. -->
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#30496b"/><stop offset=".55" stop-color="#152b47"/><stop offset="1" stop-color="#0a162b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a4c2e4"/><stop offset="1" stop-color="#273b5a"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#adffe2"/><stop offset="1" stop-color="#3bd7cb"/>
+    </linearGradient>
+  </defs>
+  <rect x="98" y="112" width="828" height="828" rx="190" fill="#071529" opacity=".16"/>
+  <rect x="100" y="98" width="824" height="824" rx="188" stroke="url(#edge)" stroke-width="5" fill="url(#body)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="60">
+    <path d="M360 380 228 512 360 644 M664 380 796 512 664 644" stroke="#f5fbff"/>
+    <path d="M574 304 450 720" stroke="url(#stroke)"/>
+  </g>
+</svg>

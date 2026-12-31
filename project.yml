@@ -1,0 +1,100 @@
+name: ByePill
+options:
+  deploymentTarget:
+    macOS: "15.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  xcodeVersion: "26.0"
+  generateEmptyDirectories: false
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_DEFAULT_ACTOR_ISOLATION: nonisolated
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    ENABLE_APP_SANDBOX: NO
+    SDKROOT: macosx
+    SUPPORTED_PLATFORMS: macosx
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    SWIFT_OBJC_BRIDGING_HEADER: Core/Notify.h
+    MARKETING_VERSION: "0.3.1"
+    CURRENT_PROJECT_VERSION: 4
+targets:
+  ByePill:
+    type: application
+    platform: macOS
+    dependencies:
+      - target: ByePillMonitor
+        embed: true
+        link: false
+        codeSign: true
+        copy:
+          destination: wrapper
+          subpath: Contents/Helpers
+    sources:
+      - App
+      - Shared
+      - Core
+      - path: Resources
+        buildPhase: resources
+      - path: LICENSE
+        buildPhase: resources
+      - path: NOTICE
+        buildPhase: resources
+      - path: CREDITS.txt
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maczhang.ByePill
+        PRODUCT_NAME: ByePill
+        ENABLE_HARDENED_RUNTIME: YES
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SWIFT_EMIT_LOC_STRINGS: NO
+  ByePillMonitor:
+    type: application
+    platform: macOS
+    sources:
+      - Monitor
+      - Core
+      - Shared
+      - App/Access.swift
+      - path: LICENSE
+        buildPhase: resources
+      - path: NOTICE
+        buildPhase: resources
+      - path: CREDITS.txt
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maczhang.ByePill.Monitor
+        PRODUCT_NAME: ByePillMonitor
+        ENABLE_HARDENED_RUNTIME: YES
+        INFOPLIST_FILE: MonitorInfo.plist
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+        SWIFT_EMIT_LOC_STRINGS: NO
+  ByePillTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Core, Tests, App/DiagnosticSnapshot.swift]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.maczhang.ByePill.Tests
+schemes:
+  ByePill:
+    build:
+      targets:
+        ByePill: all
+        ByePillTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [ByePillTests]
+    archive:
+      config: Release

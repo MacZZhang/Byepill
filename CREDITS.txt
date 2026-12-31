@@ -1,0 +1,32 @@
+胶囊拜拜 · ByePill
+Copyright (c) 2026 MacZhang
+GNU General Public License, version 3 only (GPL-3.0-only)
+
+本程序采用 GNU 通用公共许可证第 3 版。你可以依照该许可证运行、修改和再分发本程序。程序按现状提供，不附带任何担保。完整条款见 LICENSE。
+
+感谢 syscl 和 NoLive 的所有贡献者。ByePill 采用了 NoLive v26.12.21 中的部分 Objective-C 代码，保留原作者声明，详见 NOTICE。两个项目分别维护。
+
+2026-12-19 / 2026-12-22　MacZhang 对上游文件做了以下修改
+· 提取锁屏状态查询、显示会话事件监听和菜单栏图标的只读检测，供两个 Swift 目标共用。
+· 将图标结果分为可交互、未检测到与无法确认。增加显示器边界、遮挡、超时和进程退出检查。
+· 统一锁屏、屏保、睡眠和用户切换事件，增加可取消的观察器、IOKit 无界面电源监听和隔离测试。
+· 移植 AXVisualSupportAgent 菜单项的零权限重建信号检测与允许状态切换逻辑，接入 ByePill 的会话校验和撤销记录。
+
+上游项目  NoLive v26.12.21
+原作者    syscl and NoLive Contributors
+版权      Copyright (c) 2026 NoLive Contributors (syscl)
+仓库      https://github.com/syscl/NoLive
+提交      ca2f13d24f8c259d469856ec197e29fd7da56e51
+原始文件  src/macos_bridge.m (cbd5b0f961376be24dac6ae847ce17bce41a32a5)
+          src/allowlist_fsm.rs (a42f145f939d321a7ecbb1853385038478701ef0)
+改编文件  Core/NoLive/NoLiveObservation.m、NoLiveObservation.h、Core/Engine.swift、Core/MenuIcon.swift
+修改日期  2026-12-19、2026-12-22
+
+2026-12-30　MacZhang 将主窗口署名改为按频道头像资源显示。公开源码包含 ByePill 官方 App 图标，不含频道头像。
+
+图标使用说明（详见源码中的 BRANDING.md）
+编译原版、本地测试、向原项目贡献代码及原样再分发时，可以保留官方图标。推出自己的衍生版本时，必须更换 App 图标，不得将 ByePill 官方图标用作自己的产品标识。依据 GPLv3 第 7 条 (e)，本项目不授予此类商标使用权。此说明不限制 GPLv3 授予的软件权利。
+
+ByePill is distributed under GPL-3.0-only, without warranty. See LICENSE and the original upstream NOTICE. For a distributed build, use the corresponding source archive or version tag identified alongside that build.
+
+The official icon is included for building ByePill, testing, contributing and redistributing unchanged copies. When releasing your own derivative, replace the app icon. No trademark rights are granted to identify your product with the official ByePill icon (GPLv3 section 7(e)). This does not limit rights granted under the GPL. See BRANDING.md in the source package.

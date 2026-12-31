@@ -1,0 +1,3 @@
+"CFBundleName" = "ByePill";
+"CFBundleDisplayName" = "ByePill";
+"NSAppDataUsageDescription" = "ByePill uses the Live Activity settings file and Control Center folder you select. Once enabled, the helper can hide new Live Activities and the menu bar icon after wake, even after you quit. Restoring visibility stops the helper. App control permissions stay in effect.";

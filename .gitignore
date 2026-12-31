@@ -1,0 +1,29 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Conversation archive, local caches, research and packaged builds.
+/work/
+/outputs/
+*.xcarchive/
+*.p12
+*.mobileprovision
+*.provisionprofile
+
+# Creator artwork for official builds, local signing and runtime data.
+/Resources/Channel.png
+.env
+.env.*
+*.p8
+*.pem
+*.key
+*.cer
+*.bookmark
+*.xcresult/
+*.xcconfig.local
+undo.json
+notice.json
+*.dmg
+*.app/

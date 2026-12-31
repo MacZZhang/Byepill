@@ -1,0 +1,3 @@
+"CFBundleName" = "ByePill Monitor";
+"CFBundleDisplayName" = "ByePill Monitor";
+"NSAppDataUsageDescription" = "ByePill monitors the selected Live Activity settings and uses the selected Control Center folder to hide the menu bar icon if it returns after wake. Restoring visibility stops the monitor.";

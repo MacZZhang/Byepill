@@ -1,0 +1,3 @@
+"CFBundleName" = "胶囊拜拜助手";
+"CFBundleDisplayName" = "胶囊拜拜助手";
+"NSAppDataUsageDescription" = "持续隐藏时，助手监测你选定的实时活动偏好文件，并使用你选定的控制中心偏好文件夹收起唤醒后重现的菜单栏图标。恢复显示时助手停止。";

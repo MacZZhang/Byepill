@@ -1,0 +1,3 @@
+"CFBundleName" = "胶囊拜拜";
+"CFBundleDisplayName" = "胶囊拜拜";
+"NSAppDataUsageDescription" = "胶囊拜拜使用你选定的实时活动偏好文件和控制中心偏好文件夹。启用后，即使退出主程序，助手仍可收起新增实时活动和唤醒后重现的菜单栏图标。「恢复显示」可停止助手。App 的控制权限仍然有效。";
